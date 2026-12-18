@@ -23,11 +23,13 @@ Every subject has a mind map, quick-revision tables, memory tricks and 15 practi
 
 ## Want the complete notes?
 
-| Pack | Price |
-|------|-------|
-| Detailed PDF of one subject | **₹99/-** |
-| All 10 subjects' detailed PDFs **+ Online CBT access** | **₹599/-** |
+| Pack | Price | Pay |
+|------|-------|-----|
+| Detailed PDF of one subject | **₹99/-** | [Pay ₹99](https://payments.cashfree.com/links?code=Wbg18s2is5vg_hs8v) |
+| All 10 subjects' detailed PDFs **+ Online CBT access** | **₹599/-** | [Pay ₹599](https://payments.cashfree.com/links?code=qbg196o185vg_hs8v) |
 
-Email **govtjobmine@gmail.com** or DM **@govtjobmine** on Instagram with the subject name (₹99) or **ALL SUBJECTS** (₹599).
+1. Pay securely on Cashfree using the link above.
+2. Email **govtjobmine@gmail.com** or DM **@govtjobmine** on Instagram with your payment ID and the subject name (or **ALL SUBJECTS**).
+3. We send your detailed PDFs / Online CBT access.
 
 Follow **@govtjobmine** on Instagram and YouTube for daily GK reels.
